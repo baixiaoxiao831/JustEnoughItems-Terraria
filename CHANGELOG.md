@@ -1,5 +1,17 @@
 # Just Enough Items: Terraria Edition · 更新日志 / Changelog
 
+## JEI 0.1.107
+
+### 简体中文
+
+- 悬停物品时，按 U 查用途、按 R 查来源，每次按下只查询一次。按住不会重复打开页面，松开后可以再次查询。
+- 查询铁锭等可合成材料的来源时，优先显示合成配方。钓鱼匣子不会列为基础合成材料，在匣子的用途页仍可查看开匣掉落。
+
+### English (machine translation)
+
+- Hover over an item and press U for uses or R for sources. Each press opens one lookup. Holding the key no longer repeats it, and releasing it lets you search again.
+- Looking up the source of a craftable material such as an iron bar now prioritizes its crafting recipe. Fishing crates are excluded from base crafting ingredients. You can still view a crate’s contents on its uses page.
+
 ## JEI 0.1.106
 
 ### 简体中文

@@ -1,5 +1,19 @@
 # Just Enough Items: Terraria Edition · 更新日志 / Changelog
 
+## JEI 0.1.111
+
+### 简体中文
+
+- 打开魔法存储的存储终端或制作终端时，右侧会显示 JEI 物品目录。在制作终端里查看 JEI 配方，点击配方卡上的「＋」，即可回到魔法存储并选中这张配方。同一物品有多种做法时，也能选中你正在看的那一种。
+- 魔法存储联动默认开启。启用 Magic Storage 后，可在「JEI 魔法存储联动」配置里关闭右侧目录和配方选择。
+- 想用回泰拉瑞亚原版合成界面，可以在「JEI 个人设置」里关闭「在原生背包合成界面显示 JEI」。如果启用了 1.4.5 + QOL Fixes 的制作窗口，也可以选择点击背包合成锤时优先打开哪个界面。
+
+### English (machine translation)
+
+- The JEI item catalog now appears on the right when you open a Magic Storage storage or crafting access. At a crafting access, click “+” on a JEI recipe card to return to Magic Storage with that exact recipe selected, even when the item has multiple recipes.
+- Magic Storage integration is on by default. When Magic Storage is enabled, you can turn off the sidebar and recipe selection under “JEI Magic Storage integration.”
+- To use Terraria’s vanilla crafting overview, turn off “Show JEI in the vanilla crafting overview” in JEI client settings. If you use the crafting window from 1.4.5 + QOL Fixes, you can also choose which interface the inventory crafting hammer opens first.
+
 ## JEI 0.1.107
 
 ### 简体中文

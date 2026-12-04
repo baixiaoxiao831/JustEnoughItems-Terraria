@@ -1,5 +1,17 @@
 # Just Enough Items: Terraria Edition · 更新日志 / Changelog
 
+## JEI 0.1.112
+
+### 简体中文
+
+- 配方查询窗口现在可以拖拽调整大小。按住窗口右下角，左右拖动可缩放配方卡、文字和按钮，上下拖动可调整窗口高度。配方会按新高度重新分页，松开鼠标即可保存布局。
+- 在「JEI 个人设置 → 自定义布局」中，可以关闭拖拽或直接调整缩放和高度。拖拽默认开启，将两项数值都设为 100% 即可恢复默认大小。
+
+### English (machine translation)
+
+- Drag the bottom-right corner of the recipe window to resize it. Drag horizontally to scale the recipe cards, text, and buttons, or vertically to change the window height. Recipes are repaginated to fit, and releasing the mouse saves your layout.
+- Under JEI client settings → Custom layout, you can turn off drag-to-resize or set the zoom and height directly. Dragging is enabled by default. Set both values to 100% to restore the default size.
+
 ## JEI 0.1.111
 
 ### 简体中文
